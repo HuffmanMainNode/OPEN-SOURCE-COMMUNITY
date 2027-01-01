@@ -1,0 +1,20 @@
+{
+  "id": "ADR-0001",
+  "date": "2027-01-01",
+  "context": "The community needs consistent evidence records across repositories.",
+  "decision": "Use versioned JSON Schemas and human-readable templates for shared records.",
+  "rationale": [
+    "Schemas make required fields and allowed values explicit.",
+    "Templates remain readable and easy to contribute to."
+  ],
+  "alternatives": [
+    "Free-form Markdown only.",
+    "A centralized external database."
+  ],
+  "scope": "Community data pack only; project repositories retain local authority.",
+  "status": "proposed",
+  "deciders": [
+    "community-maintainers"
+  ],
+  "review_date": null
+}
