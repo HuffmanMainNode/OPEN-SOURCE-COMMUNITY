@@ -1,0 +1,29 @@
+# Community Data Pack
+Version 1.0.0 | Initial baseline | Owner: community maintainers
+
+This pack supplies human-readable procedures and machine-readable records for community coordination. It does not replace project-owned issue trackers, source trees, release metadata or security policies.
+
+## Contents
+- registries/: projects, workstreams, roles and labels
+- schemas/: JSON Schema contracts for task, evidence, research and decision records
+- templates/: task, research, decision and review templates
+- standards/: status, maturity and identifier rules
+- operations/: triage, release readiness and continuity
+- security/: security policy and threat model
+- automation/: agent contract, resource policy and first vertical slice
+
+## Data rules
+1. JSON must be valid UTF-8 and conform to its declared schema.
+2. Records use stable IDs, explicit status, responsible role and update date.
+3. Dates use ISO 8601; timestamps include timezone and preferably UTC.
+4. Verify repository status at its canonical source before changing maturity claims.
+5. Never store secrets, personal data or sensitive vulnerability details here.
+6. Use null or unknown for unavailable values; never fabricate.
+7. Keep provenance: repository URL, immutable commit SHA, environment and exact validation procedure.
+8. Automation is not execution authority. Agents must obey explicit scope, permissions and human approval gates.
+
+## Versioning
+MAJOR = incompatible schema/policy change; MINOR = backward-compatible addition; PATCH = clarification or correction.
+
+## Validation
+Parse every JSON file and validate records against their schemas. Check links and repository existence. Syntax validity does not prove factual accuracy.
