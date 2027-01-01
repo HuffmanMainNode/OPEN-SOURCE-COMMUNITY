@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0.0",
+  "workstreams": [
+    {
+      "id": "WS-01",
+      "name": "Developer Base Camp",
+      "objective": "Lightweight, reproducible Linux developer tooling and measured minimal terminal core.",
+      "projects": [
+        "HNM-002"
+      ],
+      "evidence": [
+        "clean-environment build",
+        "dependency inventory",
+        "repeatable resource benchmark",
+        "Linux and Windows CI"
+      ]
+    },
+    {
+      "id": "WS-02",
+      "name": "Open Research and Reconstruction",
+      "objective": "Authorized research converted into sourced, reproducible records, tests and useful implementations.",
+      "projects": [
+        "HNM-003",
+        "HNM-004",
+        "HNM-006",
+        "HNM-007",
+        "HNM-008"
+      ],
+      "evidence": [
+        "research record",
+        "artifact provenance",
+        "reproducible procedure",
+        "regression tests",
+        "limitations"
+      ]
+    },
+    {
+      "id": "WS-03",
+      "name": "Open Development Team Fabric",
+      "objective": "Interoperable task, worker, review, execution and evidence components without duplicated ownership.",
+      "projects": [
+        "HNM-005"
+      ],
+      "evidence": [
+        "working vertical slice",
+        "task lifecycle trace",
+        "independent review",
+        "test evidence",
+        "auditable receipt"
+      ]
+    },
+    {
+      "id": "WS-04",
+      "name": "Community Participation",
+      "objective": "Transparent contribution pathways independent of financial participation.",
+      "projects": [
+        "HNM-001",
+        "HNM-009"
+      ],
+      "evidence": [
+        "onboarding",
+        "reviewed contributions",
+        "published decisions",
+        "safe task intake"
+      ]
+    }
+  ]
+}
