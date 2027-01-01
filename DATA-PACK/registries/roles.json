@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "roles": [
+    {
+      "id": "contributor",
+      "scope": "Submit code, documentation, research and review; no implied merge or release authority."
+    },
+    {
+      "id": "reviewer",
+      "scope": "Provide scoped technical review; cannot self-approve high-impact work."
+    },
+    {
+      "id": "community-maintainer",
+      "scope": "Maintain this repository, triage community records and apply community policy."
+    },
+    {
+      "id": "project-maintainer",
+      "scope": "Own technical decisions, source changes and releases in the relevant project."
+    },
+    {
+      "id": "security-contact",
+      "scope": "Receive and coordinate sensitive vulnerability reports privately."
+    },
+    {
+      "id": "automation-agent",
+      "scope": "Perform only authorized least-privilege tasks; cannot grant itself access or approve its own high-impact actions."
+    }
+  ]
+}
