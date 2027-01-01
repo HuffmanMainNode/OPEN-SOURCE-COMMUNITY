@@ -15,6 +15,10 @@ A public coordination point for contributors working across the HuffmanMainNode 
 - [Challenges](CHALLENGES/README.md)
 - [Evidence standards](EVIDENCE/README.md)
 
+## Community data pack
+
+The [DATA-PACK](DATA-PACK/README.md) contains machine-readable project/workstream registries, JSON Schemas, reusable templates, lifecycle and release procedures, security guidance, and safe automation contracts.
+
 ## What this community does
 
 This repository coordinates people, documentation, review and cross-project contributions. It does not replace the issue trackers, source trees, release processes or technical governance of individual projects.
