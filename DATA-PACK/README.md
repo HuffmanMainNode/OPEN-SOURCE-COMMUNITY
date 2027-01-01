@@ -27,4 +27,12 @@ This pack supplies human-readable procedures and machine-readable records for co
 MAJOR = incompatible schema/policy change; MINOR = backward-compatible addition; PATCH = clarification or correction.
 
 ## Validation
-Parse every JSON file and validate records against their schemas. Check links and repository existence. Syntax validity does not prove factual accuracy.
+
+Run the maintained validator from the repository root on Linux or Windows:
+
+```sh
+python -m pip install --disable-pip-version-check jsonschema==4.23.0
+python scripts/validate_data_pack.py
+```
+
+The validator parses every JSON file, meta-validates the four Draft 2020-12 schemas, validates all four examples against their matching schemas, checks registry IDs and labels for uniqueness, validates project URLs, and verifies workstream-to-project references. CI runs this check on Linux and Windows. Syntax/schema validity does not prove factual accuracy; maintainers must still verify linked repository status and evidence.
