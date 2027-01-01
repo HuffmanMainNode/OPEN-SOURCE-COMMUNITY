@@ -1,0 +1,26 @@
+{
+  "id": "TASK-0001",
+  "title": "Document and measure a bounded CLI startup baseline",
+  "summary": "Create a reproducible baseline for the minimal command-line tool without claiming performance before measurement.",
+  "target_repositories": [
+    "https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP"
+  ],
+  "status": "proposed",
+  "priority": "p2",
+  "owner_role": "community-maintainer",
+  "dependencies": [],
+  "acceptance_criteria": [
+    "The exact source commit is recorded.",
+    "The measurement environment and commands are documented.",
+    "Repeated measurements and limitations are published."
+  ],
+  "validation_commands": [
+    "cargo build --release --locked",
+    "/usr/bin/time -v ./target/release/rusty --help"
+  ],
+  "risk_notes": "Measurements vary by host; do not generalize a single run.",
+  "authorization_scope": "Local build and execution of the project's own source only.",
+  "evidence_urls": [],
+  "created_on": "2027-01-01",
+  "updated_on": "2027-01-01"
+}
