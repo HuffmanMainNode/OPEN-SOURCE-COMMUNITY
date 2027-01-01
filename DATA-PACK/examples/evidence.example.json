@@ -1,0 +1,24 @@
+{
+  "id": "EV-0001",
+  "claim": "The documented CLI help invocation completed successfully in the stated environment.",
+  "repository": "https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP",
+  "commit": "0000000000000000000000000000000000000000",
+  "observed_on": "2027-01-01T00:00:00Z",
+  "environment": {
+    "os": "REPLACE_WITH_OS",
+    "architecture": "REPLACE_WITH_ARCH",
+    "toolchain": null,
+    "versions": {}
+  },
+  "procedure": [
+    "Replace the placeholder commit and environment with measured values.",
+    "Run the exact command and record its exit status."
+  ],
+  "result": "not_run",
+  "artifacts": [],
+  "reviewer": null,
+  "limitations": [
+    "Template example only; no test execution is asserted."
+  ],
+  "sensitive_data_reviewed": true
+}
