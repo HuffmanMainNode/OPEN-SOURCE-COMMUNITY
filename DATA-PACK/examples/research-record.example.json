@@ -1,0 +1,27 @@
+{
+  "id": "RR-0001",
+  "question": "Does the target artifact expose the documented metadata fields under the stated parser version?",
+  "scope": "A locally held artifact explicitly authorized for analysis.",
+  "authorization": "Owner-provided test fixture or written authorization.",
+  "sources": [
+    {
+      "url": "https://example.org/specification",
+      "accessed_on": "2027-01-01",
+      "relevance": "Replace with an authoritative specification source.",
+      "publisher": "Example publisher"
+    }
+  ],
+  "method": [
+    "Record artifact provenance and cryptographic digest.",
+    "Run the documented parser against a non-sensitive fixture.",
+    "Compare output with the cited specification."
+  ],
+  "findings": [],
+  "artifacts": [],
+  "limitations": [
+    "Template only; no finding is asserted."
+  ],
+  "status": "draft",
+  "reviewer": null,
+  "updated_on": "2027-01-01"
+}
