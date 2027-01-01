@@ -7,7 +7,8 @@ This pack supplies human-readable procedures and machine-readable records for co
 - registries/: projects, workstreams, roles and labels
 - schemas/: JSON Schema contracts for task, evidence, research and decision records
 - templates/: task, research, decision and review templates
-- standards/: status, maturity and identifier rules
+- examples/: illustrative JSON records (not claims of completed work)
+- standards/: status, maturity, identifier and data dictionary rules
 - operations/: triage, release readiness and continuity
 - security/: security policy and threat model
 - automation/: agent contract, resource policy and first vertical slice
