@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0.0",
+  "updated_on": "2027-01-01",
+  "source_of_truth": "Each linked repository default branch and maintainer-confirmed evidence",
+  "projects": [
+    {
+      "id": "HNM-001",
+      "name": "HUFFMANMAINNODE-2027",
+      "url": "https://github.com/HuffmanMainNode/HUFFMANMAINNODE-2027",
+      "workstream": "campaign-coordination",
+      "role": "Master portfolio, roadmap and cross-project evidence coordination",
+      "status": "in_progress"
+    },
+    {
+      "id": "HNM-002",
+      "name": "HUFFMAN-LINUX-BASE-CAMP",
+      "url": "https://github.com/HuffmanMainNode/HUFFMAN-LINUX-BASE-CAMP",
+      "workstream": "developer-infrastructure",
+      "role": "Linux developer base camp and Rusty terminal utility",
+      "status": "in_progress",
+      "note": "Minimal-core specification and benchmark protocol committed; numerical baseline pending."
+    },
+    {
+      "id": "HNM-003",
+      "name": "OPEN-RESEARCH-GRID",
+      "url": "https://github.com/HuffmanMainNode/OPEN-RESEARCH-GRID",
+      "workstream": "research",
+      "role": "Structured open research records and workflows",
+      "status": "in_progress"
+    },
+    {
+      "id": "HNM-004",
+      "name": "OPEN-CAPABILITY-LAB",
+      "url": "https://github.com/HuffmanMainNode/OPEN-CAPABILITY-LAB",
+      "workstream": "research",
+      "role": "Capability study and reconstruction",
+      "status": "in_progress"
+    },
+    {
+      "id": "HNM-005",
+      "name": "OPEN-DISTRIBUTED-AGENT-FABRIC",
+      "url": "https://github.com/HuffmanMainNode/OPEN-DISTRIBUTED-AGENT-FABRIC",
+      "workstream": "agent-infrastructure",
+      "role": "Distributed agent fabric research and implementation pathway",
+      "status": "in_progress",
+      "note": "Do not claim complete runtime until implemented and validated."
+    },
+    {
+      "id": "HNM-006",
+      "name": "REVERSE-ENGINEER-EVERYTHING",
+      "url": "https://github.com/HuffmanMainNode/REVERSE-ENGINEER-EVERYTHING",
+      "workstream": "research",
+      "role": "Reverse-engineering methodology",
+      "status": "in_progress"
+    },
+    {
+      "id": "HNM-007",
+      "name": "REVERSE-ENGINEERING-TARGETS",
+      "url": "https://github.com/HuffmanMainNode/REVERSE-ENGINEERING-TARGETS",
+      "workstream": "research",
+      "role": "Authorized target registry and study tracking",
+      "status": "in_progress"
+    },
+    {
+      "id": "HNM-008",
+      "name": "Huffman-Reverse-Intelligence",
+      "url": "https://github.com/HuffmanMainNode/Huffman-Reverse-Intelligence",
+      "workstream": "research",
+      "role": "Artifact intake and static metadata analysis",
+      "status": "in_progress",
+      "note": "Verify current commit and CI before relying on implementation claims."
+    },
+    {
+      "id": "HNM-009",
+      "name": "GateSmashers",
+      "url": "https://github.com/HuffmanMainNode/GateSmashers",
+      "workstream": "community-movement",
+      "role": "Separately governed open-source movement",
+      "status": "in_progress",
+      "note": "Governance and participation remain distinct from this community hub."
+    }
+  ]
+}
