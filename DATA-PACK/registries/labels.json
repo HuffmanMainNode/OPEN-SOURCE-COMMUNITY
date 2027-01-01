@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "labels": [
+    "area:linux",
+    "area:research",
+    "area:agent-fabric",
+    "area:community",
+    "area:documentation",
+    "area:security",
+    "area:ci",
+    "type:bug",
+    "type:feature",
+    "type:research",
+    "type:task",
+    "type:question",
+    "priority:p0",
+    "priority:p1",
+    "priority:p2",
+    "priority:p3",
+    "status:needs-triage",
+    "status:ready",
+    "status:in-progress",
+    "status:blocked",
+    "status:needs-review",
+    "status:verified",
+    "status:closed",
+    "good-first-task",
+    "help-wanted",
+    "cross-project"
+  ],
+  "priority": {
+    "p0": "Immediate severe impact; maintainer escalation.",
+    "p1": "High-impact blocker or security/reliability issue.",
+    "p2": "Normal planned work.",
+    "p3": "Low urgency or polish."
+  }
+}
