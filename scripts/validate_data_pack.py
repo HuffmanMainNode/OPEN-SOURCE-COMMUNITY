@@ -70,7 +70,7 @@ def validate_data_pack() -> None:
         )
         errors = sorted(
             validator.iter_errors(instance),
-            key=lambda error: (list(error.absolute_path), error.message),
+            key=lambda error: (tuple(str(part) for part in error.absolute_path), error.message),
         )
         if errors:
             details = "; ".join(
@@ -93,6 +93,9 @@ def validate_data_pack() -> None:
     if not all(isinstance(value, list) for value in (projects, workstreams, roles, labels)):
         fail("Registry collection fields must all be arrays")
 
+    if any(not isinstance(item, dict) for collection in (projects, workstreams, roles) for item in collection):
+        fail("Project, workstream and role registry entries must be objects")
+
     def unique_ids(items, key, label):
         values = [item.get(key) for item in items]
         if any(not isinstance(value, str) or not value for value in values):
@@ -104,13 +107,25 @@ def validate_data_pack() -> None:
     project_ids = unique_ids(projects, "id", "projects registry")
     unique_ids(workstreams, "id", "workstreams registry")
     unique_ids(roles, "id", "roles registry")
-    if len(labels) != len(set(labels)) or any(not isinstance(x, str) for x in labels):
-        fail("labels registry contains duplicate or non-string labels")
+    if any(not isinstance(label, str) for label in labels):
+        fail("labels registry contains non-string labels")
+    if len(labels) != len(set(labels)):
+        fail("labels registry contains duplicate labels")
+
+    format_checker = FormatChecker()
+    for project in projects:
+        url = project.get("url")
+        if not isinstance(url, str):
+            fail(f"Project {project.get('id')} has no URL")
+        try:
+            format_checker.check(url, "uri")
+        except Exception as error:
+            fail(f"Project {project.get('id')} has invalid URL: {error}")
 
     for workstream in workstreams:
         references = workstream.get("projects", [])
-        if not isinstance(references, list):
-            fail(f"Workstream {workstream.get('id')} projects must be an array")
+        if not isinstance(references, list) or any(not isinstance(ref, str) for ref in references):
+            fail(f"Workstream {workstream.get('id')} projects must be an array of project IDs")
         unknown = sorted(set(references) - project_ids)
         if unknown:
             fail(f"Workstream {workstream.get('id')} references unknown projects: {unknown}")
